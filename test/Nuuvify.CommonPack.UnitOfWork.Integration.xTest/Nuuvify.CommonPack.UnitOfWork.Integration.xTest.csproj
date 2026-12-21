@@ -19,6 +19,8 @@
         <PackageReference Include="Microsoft.Extensions.Http" />
 
         <!-- Testcontainers for Integration Tests -->
+        <PackageReference Include="Microsoft.IdentityModel.Tokens" VersionOverride="6.36.0" />
+        <PackageReference Include="System.IdentityModel.Tokens.Jwt" VersionOverride="6.36.0" />
         <PackageReference Include="Testcontainers.MsSql" />
     </ItemGroup>
 
